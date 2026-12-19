@@ -1,3 +1,3 @@
 {
-  "install": "cd hisab-pune && npm ci"
+  "install": "if [ -f hisab-pune/package.json ]; then cd hisab-pune; elif [ -f repos/hisab-pune/hisab-pune/package.json ]; then cd repos/hisab-pune/hisab-pune; else echo 'hisab-pune/package.json not found' >&2; exit 1; fi && npm ci"
 }
