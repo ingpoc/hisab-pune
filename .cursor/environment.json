@@ -1,3 +1,3 @@
 {
-  "install": "[ ! -d '/agent/repos/hisab-pune' ] || cd '/agent/repos/hisab-pune' || exit $?\ncd hisab-pune && npm ci"
+  "install": "cd hisab-pune && npm ci"
 }
